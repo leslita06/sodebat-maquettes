@@ -1,2 +1,0 @@
-# sodebat-maquettes
-SODEBAT, maquettes
